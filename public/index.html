@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student P2P Resource Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Roll Number Login -->
+<div id="rollModal" class="modal">
+  <div class="modal-card">
+    <h2>Student Login</h2>
+    <p>Enter your Roll Number</p>
+    <input id="rollInput" placeholder="CH.SC.U4CSE23XXX">
+    <button onclick="submitRoll()">Continue</button>
+    <span id="rollError"></span>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <h1>📡 P2P Student Resource Portal</h1>
+    <span>Department of Computer Science</span>
+  </div>
+  <div class="user-info" id="peerInfo"></div>
+</header>
+
+<main>
+
+  <section class="card upload-card">
+    <h2>Upload Study Material</h2>
+    <form id="uploadForm">
+      <input type="file" name="file" required>
+      <button type="submit">Upload</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <div class="card-header">
+      <h2>Available Resources</h2>
+      <input type="text" id="searchBox" placeholder="Search files...">
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>File Name</th>
+          <th>Student Roll No</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="fileList"></tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 | Distributed Systems – Peer to Peer Architecture</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

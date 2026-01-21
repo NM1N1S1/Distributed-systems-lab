@@ -1,0 +1,15 @@
+{
+  "name": "p2pgod",
+  "version": "1.0.0",
+  "description": "True Peer-to-Peer Student Resource Sharing System",
+  "main": "backend/peer.js",
+  "scripts": {
+    "start": "node backend/peer.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.7"
+  },
+  "type": "commonjs"
+}
